@@ -1,0 +1,12 @@
+# Database configuration
+config.php
+
+# IDE files
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
